@@ -1,4 +1,3 @@
-# Spectroscopy
 
 ## Data acquisition:
 

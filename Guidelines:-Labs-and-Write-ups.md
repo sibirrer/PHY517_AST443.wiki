@@ -1,5 +1,3 @@
-# Guidelines: Labs and Write-ups
-
 
 The [Course Notes specific to this class](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/phy517_ast443_specifics.pdf) specify general rules for how to prepare for a lab, and complete the lab report.  This is _mandatory_ reading.
 

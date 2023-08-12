@@ -1,4 +1,3 @@
-# Observing Equipment
 
 ## Mt. Stony Brook 14-inch telescope
 

@@ -1,4 +1,3 @@
-# Source Extractor: a starting guide
 
 ## Purpose
 SExtractor takes an input image (.fits file) and returns a catalog with various object properties (position, flux, and many more).  

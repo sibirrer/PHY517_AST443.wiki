@@ -1,4 +1,3 @@
-# git and GitHub usage
 
 ## Getting Started
 

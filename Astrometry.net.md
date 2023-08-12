@@ -1,4 +1,3 @@
-# Astrometry
 
 ### Path
 

@@ -1,5 +1,3 @@
-# Jupyter notebooks
-
 
 [Jupyter notebooks](https://jupyter.org/) are a great way to organize and document analysis work flows.  
 A Jupyter notebooks is effectively an interactive shell/terminal that is rendered in html and displayed in a browser.

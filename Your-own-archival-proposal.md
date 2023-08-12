@@ -1,4 +1,3 @@
-# Your own archival proposal
 
 The final lab is the full process for an observational astronomer:  you will write a project proposal, we will hold a Time Allocation Committee to rank all proposals, and your group will conduct your top-ranked project.  Because of Covid, we will only write archival proposals, in which you apply to analyze data that already exists in various data archives. These are actually quite common; there are a number of possibilities to apply for grant funding for archival research.
 

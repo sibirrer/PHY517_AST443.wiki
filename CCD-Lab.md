@@ -1,4 +1,3 @@
-# CCD Lab
 
 ### Experiment Description:
 https://github.com/sibirrer/PHY517_AST443/blob/main/ccd_lab/ccd_lab.pdf

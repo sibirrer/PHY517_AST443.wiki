@@ -1,4 +1,3 @@
-# Your own telescope proposal
 
 The final lab is the full process for an observational astronomer:  
 You will write a telescope proposal, we will hold a Time Allocation Committee to rank all proposals, and your group will observe your top-ranked project.

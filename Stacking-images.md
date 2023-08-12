@@ -1,4 +1,3 @@
-# Stacking images
 
 Often, we want to ``co-add'' images to create an image with higher signal-to-noise. 
 To do so, you need to find a (relative) astrometric solution between two (or more) images.

@@ -1,4 +1,4 @@
-# Unix, Linux, Mac OS X
+## Unix, Linux, Mac OS X
 
 Most astronomical software is run on some variant of Unix.  On a Mac, you can access the underlying "X" system through the Terminal (under Utilities) or X11 (or [XQuartz](https://www.xquartz.org/)).  Any Unix/Linux system comes with powerful command line tools.  A cheat-sheet for the most common Unix commands can be found [here](https://files.fosswire.com/2007/08/fwunixref.pdf).
 
@@ -11,7 +11,7 @@ Instructions for how to set up bash on the computers in the Lab, and useful exam
 
 ***
 
-# Programming
+## Programming
 
 ### python
 
@@ -31,7 +31,7 @@ https://github.com/drphilmarshall/GettingStarted
 
 ***
 
-# Astro Software
+## Astro Software
 
 ### ds9
 
@@ -55,7 +55,7 @@ http://www.star.bris.ac.uk/~mbt/topcat/
 
 ***
 
-# (Web-based) helpful tools
+## (Web-based) helpful tools
 
 ### astrometry.net  
 

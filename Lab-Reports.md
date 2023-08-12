@@ -1,4 +1,3 @@
-# Lab reports
 
 Lab reports are to be written in the style of a scientific journal article (Labs 2 and 3), or as a jupyter notebook (Labs 1).
 Lab 2 and 3 also require each a jupyter notebook that reproduces all the figures and data.

@@ -1,4 +1,3 @@
-# Exoplanet Transit Lab
 
 ## Experiment description
 [https://github.com/sibirrer/PHY517_AST443/blob/main/exoplanet/transit_planet_lab.pdf](https://github.com/sibirrer/PHY517_AST443/blob/main/exoplanet/transit_planet_lab.pdf)  
