@@ -10,7 +10,7 @@ Office hours: Thu 9:30-10:30am
 
 TAs:
 - Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
-- - TBD
+- Prakruth Adari (prakruth.adari 'at' stonybrook.edu), office hours TBD, ESS 443C or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
