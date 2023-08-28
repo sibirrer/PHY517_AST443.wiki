@@ -6,7 +6,10 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
-Office hours: Thu 9:30-10:30am
+Office hours: 
+- Mon 10:00-11:00am (ESS 450, Ben Levine)
+- Wed 4:30-5:30pm (ESS 457-A, Simon Birrer)
+- Fri TBD (ESS 450, Prakruth Adari)
 
 TAs:
 - Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
