@@ -77,3 +77,6 @@ SExtractor forum:
 http://www.astromatic.net/forum/forumdisplay.php?fid=4  
 "SExtractor for Dummies":  
 http://star-www.dur.ac.uk/~pdraper/extractor/Guide2source_extractor.pdf
+
+## Source Extractor in Python 
+The basic functionality has been ported into python/C via [SEP](https://github.com/kbarbary/sep). This is an excellent starting option if you are comfortable with numpy/python. The documentation can be found [here](https://sep.readthedocs.io/en/v1.1.x/tutorial.html).

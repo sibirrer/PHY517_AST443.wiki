@@ -9,11 +9,11 @@ Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)
 Office hours: 
 - Mon 10:00-11:00am (ESS 450, Ben Levine)
 - Wed 4:30-5:30pm (ESS 457-A, Simon Birrer)
-- Fri TBD (ESS 450, Prakruth Adari)
+- Fri 10:00-11:00am (ESS 450, Prakruth Adari)
 
 TAs:
-- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours TBD, ESS 457A or by appointment
-- Prakruth Adari (prakruth.adari 'at' stonybrook.edu), office hours TBD, ESS 443C or by appointment
+- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours Mon 10-11am, ESS 450 or by appointment
+- Prakruth Adari (prakruth.adari 'at' stonybrook.edu), office hours Fri 10-11am, ESS 450 or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  

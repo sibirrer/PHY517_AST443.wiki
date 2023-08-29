@@ -49,6 +49,12 @@ You can now edit the files on your local copy of the repository.  Adding new fil
 ```
 git add <filename>
 ```
+or if you want to add all the files in the current directory/subdirectories 
+```
+git add .
+```
+This is a very convenient way if you're starting a new project or made massive changes, however be careful to not also add your 35GB datafile to the github repos! It helps to edit the `.gitignore` file if you want to use this option.
+
 git really works with two repositories: one of them is your local copy, and the other one lives on the git servers.  
 To commit your edits to the local repository, use ``git commit'':
 ```

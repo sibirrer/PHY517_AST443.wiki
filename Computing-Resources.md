@@ -90,6 +90,15 @@ If you are running Linux or Mac OS X, you should be able to install it on your o
 
 ## _Help! I'm on Windows..._
 
+### Windows Subsystem for Linux
+You can install an [ubuntu shell](https://learn.microsoft.com/en-us/windows/wsl/install) that operates like a standard linux shell (so the instructions above apply) while staying in the normal Windows operating system (need to be on Windows 10 or later). **This is an extremely convenient option and makes science on Windows much easier**:
+
+#### WSL Setup
+On PowerShell: `wsl --install`.
+
+Run `ubuntu` in any terminal and voilà! This may take a few minutes to set-up the first time but afterwards should boot up in seconds.
+
+
 ### Remote login to astro computers from Windows
 To setup an SSH connection from a Windows machine, do the following:
 
