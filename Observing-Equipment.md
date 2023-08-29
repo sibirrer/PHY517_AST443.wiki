@@ -24,7 +24,9 @@ A set of standard broad-band BVRI and a narrow-band H-alpha filters are availabl
 We have two DADOS spectrographs; one has the low-resolution grating (200 l/mm) installed, the other the high-resolution grating (900 l/mm).  
 [Step-by-step instructions](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/spectrograph_instructions.pdf)  
 [Spectrograph manual](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/dados_spectrograph_manual.pdf)  
-[Tutorial by B. Koch](https://www.unitronitalia.com/schede/Baader-Dados-tutorial.pdf)
+[Tutorial by B. Koch](https://www.baader-planetarium.com/en/downloads/dl/file/id/193/product/0/dados_slit_spectrograph_tutorial_110_pages.pdf)
+
+[BROKEN Tutorial by B. Koch](https://www.unitronitalia.com/schede/Baader-Dados-tutorial.pdf)
 
 ## CCD camera and AutoGuider for spectroscopy
 
