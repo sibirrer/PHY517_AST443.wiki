@@ -4,8 +4,8 @@
 
 ## Selecting your targets
 
-Note: the following needs to be done as part of Homework 2.  
-For Homework 2 you should only submit the plot specified below (3.), as well as your requested observation dates (11.).  
+Note: the following needs to be done in preparation for the lab.  
+You should only submit the plot specified below (3.), as well as your requested observation dates (11.).  
 However, your lab report should include a section of how you selected your target. 
 
 1) You can find the current catalog of known exoplanets at [http://exoplanet.eu/catalog/all\_fields/](http://exoplanet.eu/catalog/all\_fields/).
