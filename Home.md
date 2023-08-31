@@ -9,7 +9,7 @@ Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)
 Office hours: 
 - Mon 10:00-11:00am (ESS 450, Ben Levine)
 - Wed 4:30-5:30pm (ESS 457-A, Simon Birrer)
-- Fri 1:00-2:00m (ESS 450, Prakruth Adari)
+- Fri 1:00-2:00pm (ESS 450, Prakruth Adari)
 
 TAs:
 - Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours Mon 10-11am, ESS 450 or by appointment
