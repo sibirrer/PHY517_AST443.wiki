@@ -10,6 +10,9 @@ There are enough computers so that every group can use one, but not enough for a
 The computers in the Astro Computing Lab all run Linux, with which you should be familiar from PHY 277.  
 If you are a bit rusty on your Linux command line skills, you may find a "cheat sheet" such as [this one](https://image.isu.pub/090512182655-0429aa8f37f546af9770298480657ef3/jpg/page_1.jpg) useful.
 
+A general description of the computing machines and software available can be found [here](https://www.astro.sunysb.edu/astro/localcomputing.html).
+
+
 #### Your log-in
 
 You will receive either an e-mail, or a sheet of paper with your username and initial password.  **Do not give this paper to anybody else, or leave it lying around.**  
