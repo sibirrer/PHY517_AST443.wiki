@@ -30,7 +30,7 @@ To select it, click on the settings wheel on the screen where you enter your pas
 
 The first time that you log into a specific machine in the lab (e.g. ``spock``), it will set up basic configuration files in your account's home directory on that machine, ``/home/<username>``.  
 This will make subsequent log-ins to the same machine faster.  **Everything else in /home/username will be deleted every night.**  
-To not lose your files, keep them on ``/kirk/home/<username>`` or ``/astrolab/Fall_23/<username>``  (both of these are visible from all machines).
+To not lose your files, keep them on ``/kirk/home/<username>`` or ``/astrolab/Fall23/<username>``  (both of these are visible from all machines).
 
 #### Changing your password
 
