@@ -14,7 +14,7 @@ Some ideas:
 Your data might even contribute to a journal paper!  However, make sure that there is a measurement aspect to your project (i.e. not just plotting a lightcurve).  
 You can choose to add archival data (e.g. lightcurve data from AAVSO) to your own data to facilitate this.
 * Other resources for transient events include [ZTF](https://www.ztf.caltech.edu/), the [Transient Name Server](https://www.wis-tns.org/), and [this list of recent supernovae](https://www.rochesterastronomy.org/supernova.html). 
-* For ideas specifically for spectroscopy, check [this forum](http://www.spectro-aras.com/forum/).
+* For ideas specifically for spectroscopy, check [this forum](http://www.astrosurf.com/aras/).
 * Think back of the concepts taught in your basic astronomy course.  There are "standard" labs such as constructing color-magnitude diagrams.  Make sure you have a quantitative science goal!
 * Imaging analyses often acquire deep exposures of targets.  It is straightforward to combine a set of exposures with the {\tt scamp} program.
 * For the data analysis, you can combine your data with external data.  A list of resources can be found [here](https://github.com/sibirrer/PHY517_AST443/wiki/Astronomical-Data-Archives).
@@ -22,7 +22,7 @@ You can choose to add archival data (e.g. lightcurve data from AAVSO) to your ow
 
 Your proposal has to be distinct from your lab-mates, so be sure to check with them.  They will automatically be Co-Investigators on your proposal.
 
-Figure out the technical aspects of your project.  When is your target observable? What filter or grating do you need?  What should the exposure times be?  Use your experience from the previous labs, and the manuals of the instruments as guides.
+Figure out the technical aspects of your project.  When is your target observable? What filter or grating do you need?  What should the exposure times be?  Use your experience from the previous labs, and the manuals of the instruments as guides. Read the lab manual for Lab 2 of the same observation type.
 
 Use the latex template provided below to write your proposal. Note that at most 1 page can be used for the scientific justification. The other pages may be used for figures, tables, and object list. You have to use an 11-pt font, 1-inch margins, and single spacing, otherwise your proposal will be disqualified!  
 Make sure to submit your proposal by the deadline - late submissions cannot be accepted!
