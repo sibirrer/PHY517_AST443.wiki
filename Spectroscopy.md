@@ -11,7 +11,7 @@
 ## Lab options 
 
 1. [Spectroscopy of an Emission-Line Nebula](https://github.com/sibirrer/PHY517_AST443/blob/main/spectroscopy_lab/nebula.pdf)
-2. [Spectroscopy of Bright Stars](https://docs.google.com/document/d/1GAPU_6AFP_RwJjjBn9qRai_CO8z9bnfXtR8iWuMhMPY/edit)
+2. [Spectroscopy of Bright Stars](https://docs.google.com/document/d/1KUQTrOjeX6aWm7YsVszJJxU2NbNdfP9euyIqogGqvs8/edit?usp=sharing)
 
 ## Resources for the data analysis:
 [Some helpful python commands](https://github.com/sibirrer/PHY517_AST443/blob/main/tutorials/Some%20spectroscopy%20tools.ipynb), reading in [this file.](https://github.com/sibirrer/PHY517_AST443/blob/main/tutorials/spec_example.fits)
