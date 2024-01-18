@@ -1,6 +1,6 @@
 [General Information](https://github.com/sibirrer/PHY517_AST443/wiki)
 * [Syllabus](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/syllabus.pdf)
-* [**Schedule w/ links to slides, HW, etc.**](https://github.com/sibirrer/PHY517_AST443/wiki/Schedule-Fall-2023)
+* [**Schedule w/ links to slides, HW, etc.**](https://github.com/sibirrer/PHY517_AST443/wiki/Schedule-Spring-2024)
 * [Grading](https://github.com/sibirrer/PHY517_AST443/wiki/Grading)
 * [Academic Policies](https://github.com/sibirrer/PHY517_AST443/wiki/Academic-Policies)
 
