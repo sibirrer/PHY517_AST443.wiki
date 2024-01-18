@@ -1,19 +1,19 @@
 ## General Information
 
-Class time and place:  TueThu 4:00 - 6:50pm, ESS 450
+Class time and place:  MonWed 2:30 - 5:30pm, SOCBEHAV SCI N108 (with alternative to ESS 450 TBD)
 
 Credits: 3 (PHY 517) or 4 (AST 443)  
 
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
-Office hours: 
-- Mon 10:00-11:00am (ESS 450, Ben Levine)
-- Wed 4:30-5:30pm (ESS 457-A, Simon Birrer)
-- Fri 1:00-2:00pm (ESS 450, Prakruth Adari)
+Office hours (TBD): 
+- Tue TBD (ESS 450, Ben Levine)
+- Thu 4:30-5:30pm (ESS 457-A, Simon Birrer)
+- Fri TBD (ESS 450, Zhi Chen)
 
 TAs:
-- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours Mon 10-11am, ESS 450 or by appointment
-- Prakruth Adari (prakruth.adari 'at' stonybrook.edu), office hours Fri 1-2pm, ESS 450 or by appointment
+- Ben Levine (benjamin.c.levine 'at' stonybrook.edu), office hours Tue TBD, ESS 450 or by appointment
+- Zhi Chen (zhi.chen.3 'at' stonybrook.edu), office hours Fri TBD, ESS 450 or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
