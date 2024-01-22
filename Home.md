@@ -1,14 +1,14 @@
 ## General Information
 
-Class time and place:  MonWed 2:30 - 5:30pm, SOCBEHAV SCI N108 (with alternative to ESS 450 TBD)
+Class time and place:  MonWed 2:30 - 5:30pm, ESS 450
 
 Credits: 3 (PHY 517) or 4 (AST 443)  
 
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
 Office hours (TBD): 
-- Tue TBD (ESS 450, Ben Levine)
-- Thu 4:30-5:30pm (ESS 457-A, Simon Birrer)
+- Tue 11:30am-12:30pm (ESS 450, Ben Levine)
+- Thu 3:00-4:00pm (ESS 457-A, Simon Birrer)
 - Fri TBD (ESS 450, Zhi Chen)
 
 TAs:
