@@ -53,7 +53,7 @@ is mounted under
 ```
 /astrolab/Spring24/<username>
 ```
-where again you have to replace _<username>_ with your personal username.  
+where again you have to replace _<username>_ with your personal username. The path is not accessible from ``kirk``, only from  ``uhura`` or ``vulcan``.
 
 **Also make sure to back up your data, and your scripts(!), somewhere else, e.g. your google drive!**
 
