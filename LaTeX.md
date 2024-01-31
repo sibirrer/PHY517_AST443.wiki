@@ -14,7 +14,8 @@ These are installed on data processing computers in the Astro Computing Lab.
 
 ### Examples
 
-An example LaTeX document is [example.tex](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/example.tex) in this repository, along with [references.bib](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/references.bib) as example references file.  You will also need [sofi_composite_2_crop.jpg](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/sofi_composite_2_crop.jpg) to compile without errors.  To compile this document, execute the following from the command line:
+An example LaTeX document is [example.tex](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/example.tex) in this repository, along with [references.bib](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/references.bib) as example references file.  
+You will also need [sofi_composite_2_crop.jpg](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/sofi_composite_2_crop.jpg) and the [aastex631.cls](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/aastex631.cls) style file to compile without errors.  To compile this document, execute the following from the command line:
 ```
 pdflatex example.tex
 bibtex example
@@ -23,7 +24,7 @@ pdflatex example.tex
 ```
 Running multiple times is necessary to correctly place all the references - something that LaTeX can automatically keep track of.  On uhura, you can view the resulting pdf file using ``evince`` or ``okular``.
 
-A fairly extensive example file specifically for the AASTeX package is [sample61.tex](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/sample61.tex).
+A fairly extensive example file specifically for the AASTeX package is [sample61.tex](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/sample61.tex) (attention using the correct style file).
 
 These are only example files to get you started; there is a lot of information on LaTeX on the web, e.g.
 https://www.latex-project.org/
