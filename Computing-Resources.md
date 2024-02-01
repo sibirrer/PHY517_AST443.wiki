@@ -51,9 +51,9 @@ You can work on them by logging in remotely, e.g. from one of the other computer
 We have a large disk to contain your data, which is separate from your ``home`` directory.  The disk space allocated to
 is mounted under
 ```
-/astrolab/Spring24/<username>
+/home/astrolab/Spring_24/<username>
 ```
-where again you have to replace _<username>_ with your personal username. The path is not accessible from ``kirk``, only from  ``uhura`` or ``vulcan``.
+where again you have to replace _<username>_ with your personal username. The path is not accessible from ``kirk``,  ``uhura`` or ``vulcan``.
 
 **Also make sure to back up your data, and your scripts(!), somewhere else, e.g. your google drive!**
 
