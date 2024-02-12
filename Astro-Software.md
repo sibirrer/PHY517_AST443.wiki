@@ -22,7 +22,7 @@ A helpful feature of python is that a lot of documentation is available on the w
 
 ### github
 
-github is a platform for code repositories, which makes it easy for multiple people to work on one piece of software, while keeping track of changes and version.  In addition, it comes with wiki pages for documentation, and "issues" for discussion threads.  Code can be accessed via command-line, in the browser, or apps.  
+GitHub is a platform for code repositories, which makes it easy for multiple people to work on one piece of software, while keeping track of changes and version.  In addition, it comes with wiki pages for documentation, and "issues" for discussion threads.  Code can be accessed via command-line, in the browser, or apps.  
 https://github.com/  
 Here is a starter tutorial video:  
 https://www.youtube.com/watch?v=2g9lsbJBPEs  
@@ -39,6 +39,13 @@ Versatile tool for viewing fits files (images).
 http://ds9.si.edu/site/Home.html
 
 ### Astropy fits handling
+
+Astropy has a very convenient interface for handling fits data. We refer to the official 
+[fits handling tutorial](https://docs.astropy.org/en/stable/io/fits/) for examples and use cases.
+
+How to make a multi-filter RGB color image with astropy? See [example using astropy with matplotlib](https://docs.astropy.org/en/stable/visualization/rgb.html)
+
+
 
 ### Source Extractor
 
