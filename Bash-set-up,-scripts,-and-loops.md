@@ -5,17 +5,27 @@ http://www.tldp.org/LDP/abs/html/
 
 ### Setting up your bash shell on uhura/vulcan
 
-You need to tell your bash environment where the various executables (and other files) are located.  To do so, copy the following into your ``.bashrc`` file on ``uhura``:
+You need to tell your bash environment where the various executables (and other files) are located.  To do so, replace the current contents of your ``.bashrc`` file on ``uhura`` with the following:
+
+
 ```
-export PATH=/usr/local/conda39/conda39/bin:$PATH
+# .bashrc
+
+# Source global definitions
+if [ -f /etc/bashrc ]; then
+        . /etc/bashrc
+fi
+
+# User specific aliases and functions
+export PATH=/usr/local/conda27/conda27/bin:$PATH
 export PATH=$PATH:/usr/local/ds9/saods9/bin
+export PATH=$PATH:/usr/local/topcat/bin
+export PATH=$PATH:/usr/local/astrometry/bin
 export PATH=$PATH:/usr/local/sextractor/bin
-
-export HEADAS=/usr/local/heasarc/heasoft-6.22/x86_64-unknown-linux-gnu-libc2.17
-. $HEADAS/headas-init.sh
-
+export PATH=$PATH:/usr/local/dfits/bin
 export TEXINPUTS=.:/usr/local/latex/aastex_611/:$TEXINPUTS
 ```
+
 After you have done this, type ``. ${HOME}/.bashrc`` (on the command line) for these changes to take effect for your current session.  Alternatively, log out and log back in - the ``.bashrc`` file is loaded on start-up.
 
 Note that the ``.bashrc`` files are not shared between the different computers in the lab.  Therefore, if you are working on ``vulcan`` (or another machine), then you need to copy your ``.bashrc`` file from ``uhura`` to that computer.
