@@ -33,3 +33,4 @@ Computing
 * [Astrometry.net](https://github.com/sibirrer/PHY517_AST443/wiki/Astrometry.net)
 * [Image arithmetic (+ftools)](https://github.com/sibirrer/PHY517_AST443/wiki/Image-arithmetic)
 * [Stacking images](https://github.com/sibirrer/PHY517_AST443/wiki/Stacking-images)
+* [Cosmic ray reduction](https://github.com/sibirrer/PHY517_AST443/wiki/cosmic_ray_reduction)
