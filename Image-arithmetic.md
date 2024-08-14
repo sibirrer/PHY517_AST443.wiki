@@ -13,3 +13,13 @@ See the [FITS files in python](https://github.com/sibirrer/PHY517_AST443/blob/ma
 Astropy has a [CCD data reduction guide](http://www.astropy.org/ccd-reduction-and-photometry-guide/v/dev/notebooks/00-00-Preface.html#software-setup-getting-started-on-your-computer) with an extensive list of [jupyter notebooks](https://github.com/astropy/ccd-reduction-and-photometry-guide/tree/main).
 Most operations are done with numpy array operations. A quick start guide to numpy arrays is provided [here](https://numpy.org/doc/stable/user/quickstart.html).
 
+
+### Background subtraction
+
+The background subtraction can be performed using [photutils](https://photutils.readthedocs.io/en/stable/).
+First you estimate the background following [backgroudn method](https://photutils.readthedocs.io/en/stable/background.html) for every ’science image’. 
+Then you subtract the background image from each science image. Have a look at the image after background subtraction, 
+the process is not trivial. You have to play with parameters in order to obtain a good result.
+
+
+
