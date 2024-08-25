@@ -13,7 +13,7 @@ Office hours (TBD):
 
 TAs:
 - Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours Tue TBD, ESS 450 or by appointment
-- Jake Hassan (jake.hassan 'at' stonybrook.edu), office hours Fri TBD, ESS 450 or by appointment
+- Ivy Huang (ivy.m.huang 'at' stonybrook.edu), office hours Fri TBD, ESS 450 or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
