@@ -7,9 +7,9 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
 Office hours (TBD): 
-- Tue 3:30pm-4:30pm (ESS 450, Paras Sharma)
+- Tue 1:00pm-2:00pm (ESS 450, Paras Sharma)
 - Thu 10am-11am (ESS 457-A, Simon Birrer)
-- Fri TBD (ESS 450, Ivy Huang)
+- Fri 1:00pm-2:00pm (ESS 450, Ivy Huang)
 
 TAs:
 - Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours Tue TBD, ESS 450 or by appointment
