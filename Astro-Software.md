@@ -79,7 +79,7 @@ https://stellarium.org
 ### StarAlt
 
 Web tool to help plan observations.  
-http://catserver.ing.iac.es/staralt/index.php
+https://astro.ing.iac.es/staralt/
 
 ### Heavens Above
 
