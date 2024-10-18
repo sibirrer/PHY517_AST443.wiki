@@ -1,8 +1,12 @@
 
 ### Path
 
+astrometry.net is installed on ``spock`` and the executables are located at ``/usr/local/astrometry/bin``.
+The data files are located in  ``/astrolab/astrometry_data``.
+
 Make sure your path variable is correctly set:
 https://github.com/sibirrer/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops
+
 
 ### Running ``solve-field''
 
@@ -15,7 +19,6 @@ solve-field --ra [raguess] --dec [decguess] --radius [searchrad] [filename] -m /
 ```
 and replacing ``[raguess]`` etc. with your estimates of the center position (in decimal degrees).  The search radius is specified in degrees.
 
-If you get a python error when trying to run ``solve-field``, execute the line ``export PATH=/usr/local/conda27/conda27/bin:$PATH`` in your terminal and try again.
 
 ### Looping over many files
 
