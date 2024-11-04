@@ -7,6 +7,10 @@ The data files are located in  ``/astrolab/astrometry_data``.
 Make sure your path variable is correctly set:
 https://github.com/sibirrer/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops
 
+### using Astroquery API
+You can also run astrometry.net through an Astroquery API without needing to install it locally.
+See the instructions for the Astroquery [astrometry_net module](https://astroquery.readthedocs.io/en/latest/astrometry_net/astrometry_net.html).
+
 
 ### Running ``solve-field''
 
