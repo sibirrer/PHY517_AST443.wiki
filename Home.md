@@ -7,13 +7,13 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
 Office hours (TBD): 
-- Tue 1:00pm-2:00pm (ESS 450, Paras Sharma)
-- Thu 10am-11am (ESS 457-A, Simon Birrer)
-- Fri 1:00pm-2:00pm (ESS 450, Ivy Huang)
+- TBD (ESS 450, Paras Sharma)
+- TBD (ESS 457-A, Simon Birrer)
+- TBD (ESS 450, Bela Arwen)
 
 TAs:
 - Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours Tue TBD, ESS 450 or by appointment
-- Ivy Huang (ivy.m.huang 'at' stonybrook.edu), office hours Fri TBD, ESS 450 or by appointment
+- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Fri TBD, ESS 450 or by appointment
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
@@ -40,7 +40,7 @@ Students will work in groups of two or three to conduct observational experiment
 
 In Lab 1, students measure properties of astronomical CCD cameras, take images of several astronomical objects, and develop a calibration scheme for optical imaging.  
 In Lab 2.1, students will acquire time-series photometry of an exoplanet transit using the rooftop telescope.  
-For Lab 2.2, students will analyze optical spectra of a Planetary Nebula (on available data).  
+For Lab 2.2, students will analyze optical spectra of a Planetary Nebula or conduct spectroscopy of stars.  
 For Lab 3, students will write a telescope proposal for a project of their own choosing with the rooftop telescope; each group will then conduct their highest-ranked project.
 
 Students can choose either Lab 2.1 or 2.2 (photometry or spectroscopy). Lab 3 has to use the opposite observational method.
