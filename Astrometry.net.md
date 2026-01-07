@@ -1,16 +1,15 @@
+[Astrometry.net](https://astrometry.net/) is a tool to determine the location of an image on the sky.  There is a [web interface](https://nova.astrometry.net/) for solving individual images, but when you are solving many images (e.g. for the exoplanet lab), it is preferable to [download](https://astrometry.net/use.html) it.  If you download it to your laptop, make sure to also download the [index files](http://data.astrometry.net/) (i.e. reference star catalogs).  Astrometry.net is installed on the computing cluster.
+
+### Python set-up
+
+Make sure the relevant python packages are installed.  Follow [these instructions](https://github.com/anjavdl/PHY517_AST443/wiki/Python) to do so for the computing cluster. 
+
+*Note:*  if you still get python errors after `pip install`-ing astropy, try to install your own python environment via Miniconda and astropy (see python wiki page).
 
 ### Path
 
-astrometry.net is installed on ``spock`` and the executables are located at ``/usr/local/astrometry/bin``.
-The data files are located in  ``/astrolab/astrometry_data``.
-
 Make sure your path variable is correctly set:
-https://github.com/sibirrer/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops
-
-### using Astroquery API
-You can also run astrometry.net through an Astroquery API without needing to install it locally.
-See the instructions for the Astroquery [astrometry_net module](https://astroquery.readthedocs.io/en/latest/astrometry_net/astrometry_net.html).
-
+https://github.com/anjavdl/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops
 
 ### Running ``solve-field''
 
@@ -23,7 +22,6 @@ solve-field --ra [raguess] --dec [decguess] --radius [searchrad] [filename] -m /
 ```
 and replacing ``[raguess]`` etc. with your estimates of the center position (in decimal degrees).  The search radius is specified in degrees.
 
-
 ### Looping over many files
 
-Also see https://github.com/sibirrer/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops .
+Also see https://github.com/anjavdl/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops .

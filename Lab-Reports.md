@@ -1,12 +1,12 @@
 
-Lab reports are to be written in the style of a scientific journal article (Labs 2 and 3), or as a jupyter notebook (Labs 1).
-Lab 2 and 3 also require each a jupyter notebook that reproduces all the figures and data.
+Lab reports are to be written in the style of a scientific journal article, accompanied by a jupyter notebook.
+All Labs require a jupyter notebook that reproduces all the figures and data.
 Each student has to hand in their own lab report.  
 Code and plots can be the same within a lab group; however, the description has to be entirely your own.
 
-For both types of reports, the aim it to provide a _complete_ description of your work.  I.e. somebody who reads the report should be able to understand exactly _what_ you did, and _why_ you dit it, and - if you handed them your data - implement the same analysis steps and arrive at the same results.
+The aim of the paper-style report is to provide a _complete_ description of your work.  I.e. somebody who reads the report should be able to understand exactly _what_ you did, and _why_ you dit it, and - if you handed them your data - implement the same analysis steps and arrive at the same results.
 
-Please submit your report as pdf file *to the google submission form*.  Name the report as ``123456789_LabX_123456788_123456787.pdf``, replacing ``12345678?`` with your SBU ID, resp. your co-author's SBU ID, and the ``X`` with the Lab number.
+Please submit your report as pdf file *to the google submission form*.  Name the report as ``LabX_123456789.pdf``, replacing ``12345678?`` with your SBU ID and the ``X`` with the Lab number.
 
 # Paper-style lab reports
 
@@ -19,7 +19,7 @@ Titles need to be descriptive.  "Lab 2 report" is not descriptive, state what yo
 
 ### Author List
 
-Remember to use SBU IDs only for anonymous reports.  List your ID first, then those of your co-author(s).  Make sure to add your affiliations; ours is:    
+Remember to use only the SBU IDs for anonymous reports.  List your ID first, then those of your co-author(s).  Make sure to add your affiliations; ours is:    
 *Department of Physics and Astronomy, Stony Brook University, Stony Brook, NY 11794, USA*
 
 ### Abstract
@@ -36,7 +36,7 @@ The last paragraph of the introduction is a brief outline of the paper, e.g. "In
 
 ### Target selection
 
-Can be its own section, or part of the introduction.
+Can be its own section, or part of the data/observations section.
 
 ### Section:  "Data" / "Observations"
 
