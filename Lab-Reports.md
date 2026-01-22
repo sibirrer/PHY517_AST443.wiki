@@ -1,4 +1,6 @@
 
+[Writing is Thinking!](https://www.nature.com/articles/s44222-025-00323-4)
+
 Lab reports are to be written in the style of a scientific journal article, accompanied by a jupyter notebook.
 All Labs require a jupyter notebook that reproduces all the figures and data.
 Each student has to hand in their own lab report.  
