@@ -43,6 +43,7 @@ Observing nights are first-come, first-serve, so the first group submit all mate
 ## Selecting your targets - new description
 
 You can use the [Swarthmore Transit Prediction Tool](https://astro.swarthmore.edu/transits/) to do steps 1-9 for you.  You still need to prepare the google doc described in step 11.
+There is also the tool by Xianzhe Tang (former SBU undergraduate) [findAvailableTransit](https://trivialtz.github.io/findAvailableTransit/). You need to check your results!
 
 ## Preparing your observations
 
