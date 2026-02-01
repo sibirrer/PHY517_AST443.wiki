@@ -23,6 +23,7 @@ Computing
 * [Computing Resources](https://github.com/sibirrer/PHY517_AST443/wiki/Computing-Resources)
 * [Astro Software Overview](https://github.com/sibirrer/PHY517_AST443/wiki/Astro-Software)
 * [Bash](https://github.com/sibirrer/PHY517_AST443/wiki/Bash-set-up,-scripts,-and-loops)
+* [awk and sed](https://github.com/sibirrer/PHY517_AST443/wiki/awk-and-sed)
 * [LaTeX](https://github.com/sibirrer/PHY517_AST443/wiki/LaTeX)
 * [Python](https://github.com/sibirrer/PHY517_AST443/wiki/Python)
 * [jupyter](https://github.com/sibirrer/PHY517_AST443/wiki/jupyter)
