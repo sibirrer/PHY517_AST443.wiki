@@ -7,13 +7,14 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
 Office hours (TBD): 
-- Tuesdays 3:30-4:30pm![img.png](img.png) (ESS 450, Paras Sharma)
-- TBD (ESS 450, Bela Arwen)
+- Tuesdays 3:30-4:30pm (ESS 451, Bela Arwen)
+- Thursdays 5:00-6:00pm (ESS 451, Bela Arwen)
 - Fridays 2:30-3:30pm (ESS 457-A, Simon Birrer)
 
 TAs:
-- Paras Sharma (paras.sharma 'at' stonybrook.edu), office hours Tue TBD, ESS 450 or by appointment
-- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Fri TBD, ESS 450 or by appointment
+- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Tue/Thu, ESS 451 or by appointment
+- Paras Sharma (paras.sharma 'at' stonybrook.edu), night-time observing only
+
  
 Suggested texts:  
 - Measuring the Universe, G. Rieke (Cambridge University Press, 2012)  
