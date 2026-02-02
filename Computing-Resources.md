@@ -73,6 +73,7 @@ To setup an SSH connection from a Windows machine, do the following:
 * Download and install PuTTY: click on "putty.exe" [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 * Download and install Xming: [here](https://sourceforge.net/projects/xming/files/Xming/6.9.0.31/Xming-6-9-0-31-setup.exe/download) 
 * Launch Xming and open PuTTY. Under "host" type _uhura.astro.sunysb.edu_. Under "Category:" on the left hand side, click the "+" sign next to SSH. Then under X11, click the box next to "enable X11 forwarding"
+* To change the password, you should log into _kirk.astro.sunysb.edu_.
 * go back to "Session," type a session name under "Saved Sessions" and click "Save." 
 * click "Open" at the bottom of the screen to start your session.  Enter your username and password as directed.
 * check that everything is working by typing _ds9_ into the command line.  A new window should appear.
