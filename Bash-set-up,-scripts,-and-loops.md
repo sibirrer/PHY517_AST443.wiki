@@ -18,8 +18,8 @@ fi
 
 # User specific aliases and functions
 export PATH=/usr/local/conda27/conda27/bin:$PATH
-export PATH=$PATH:/usr/local/ds9/saods9/bin
-export PATH=$PATH:/usr/local/topcat/bin
+export PATH=$PATH:/usr/local/topcat
+export PATH=$PATH:/usr/local/ds9/bin
 export PATH=$PATH:/usr/local/astrometry/bin
 export PATH=$PATH:/usr/local/sextractor/bin
 export PATH=$PATH:/usr/local/dfits/bin
