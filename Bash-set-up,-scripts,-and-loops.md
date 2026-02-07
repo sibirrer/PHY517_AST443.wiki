@@ -14,7 +14,7 @@ You need to tell your bash environment where the various executables (and other 
 # Source global definitions
 if [ -f /etc/bashrc ]; then
         . /etc/bashrc
-fi
+fi:
 
 # User specific aliases and functions
 export PATH=/usr/local/conda27/conda27/bin:$PATH
