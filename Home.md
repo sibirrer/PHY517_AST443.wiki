@@ -12,7 +12,7 @@ Office hours (TBD):
 - Fridays 2:30-3:30pm (ESS 457-A, Simon Birrer)
 
 TAs:
-- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Tue/Thu, ESS 451 or by appointment
+- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Tue/Thu, ESS 352 or by appointment
 - Paras Sharma (paras.sharma 'at' stonybrook.edu), night-time observing only
 
  
