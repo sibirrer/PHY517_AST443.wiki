@@ -60,6 +60,26 @@ Helpful for interactive viewing of large catalogs, including in fits or VOTable 
 http://www.star.bris.ac.uk/~mbt/topcat/
 
 
+### Astroalign
+[ASTROALIGN](https://github.com/quatrope/astroalign) is a python module that will try to align two stellar astronomical images, especially when there is no WCS information available.
+It does so by finding similar 3-point asterisms (triangles) in both images and deducing the affine transformation between them.
+
+
+### Glob
+[Glob](https://docs.python.org/3/library/glob.html) is a standard python library.
+Glo imports all files in a given directory. Makes it easy to import without having to distinguish names.
+
+
+### Photutils
+[Photutils](https://photutils.readthedocs.io/en/stable/) is a Python library that provides commonly-used tools and key functionality for detecting and performing photometry of astronomical sources. Tools are provided for background estimation, star finding, source detection and extraction, aperture photometry, PSF photometry, image segmentation, centroids, radial profiles, and elliptical isophote fitting. It is a coordinated package of Astropy and integrates well with other Astropy packages, making it a powerful tool for astronomical image analysis.
+
+### CCDProc
+[CCDProc](https://ccdproc.readthedocs.io/en/latest/) s is an Astropy affiliated package for basic data reductions of CCD images. It provides the essential tools for processing of CCD images in a framework that provides error propagation and bad pixel tracking throughout the reduction process.
+
+
+
+
+
 ***
 
 ## (Web-based) helpful tools
