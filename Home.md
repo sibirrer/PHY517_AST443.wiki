@@ -13,7 +13,7 @@ Office hours (TBD):
 
 TAs:
 - Ryan Brady (ryan.m.brady 'at' stonybrook.edu), office hours TBD or by appointment
-- TBD
+- James Buda (james.buda 'at' stonybrook.edu), office hours TBD or by appointment
 
  
 Suggested texts:  
