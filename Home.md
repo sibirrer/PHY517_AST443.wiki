@@ -7,13 +7,13 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
 Office hours (TBD): 
-- Tuesdays 2:30-3:30pm (ESS 352, Bela Arwen)
-- Thursdays 5:00-6:00pm (ESS 352, Bela Arwen)
-- Fridays 2:30-3:30pm (ESS 457-A, Simon Birrer)
+- Tuesdays TBD
+- Thursdays TBD
+- Fridays TBD
 
 TAs:
-- Bela Arwen (bela.arwen 'at' stonybrook.edu), office hours Tue/Thu, ESS 352 or by appointment
-- Paras Sharma (paras.sharma 'at' stonybrook.edu), night-time observing only
+- Ryan Brady (ryan.m.brady 'at' stonybrook.edu), office hours TBD or by appointment
+- TBD
 
  
 Suggested texts:  
