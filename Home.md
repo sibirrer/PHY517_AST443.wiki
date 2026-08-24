@@ -6,10 +6,11 @@ Credits: 3 (PHY 517) or 4 (AST 443)
 
 Instructor: Simon Birrer (simon.birrer 'at' stony brook.edu, ESS 457-A)  
 
-Office hours (TBD): 
-- Tuesdays TBD
-- Thursdays TBD
-- Fridays TBD
+Office hours: 
+- Tuesdays 2-3pm (Ryan Brady, ESS 451)
+- Thursdays 4-5pm (Prof. Simon Birrer, ESS 457-A)
+- Fridays 2-3pm (James Buda, ESS 451)
+
 
 TAs:
 - Ryan Brady (ryan.m.brady 'at' stonybrook.edu), office hours TBD or by appointment
