@@ -69,8 +69,8 @@ You can use your own laptop to log into a machine in the lab, see above.  In add
 
 
 ### Try Windows Subsystem for Linux (WSL)
-You have different options and the best solutions might evolve. Lately, a convenient way is to use [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/install).
-The link describes how to set up WSL.
+You have different options and the best solutions might evolve. Lately, a convenient way is to use [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about).
+Follow the [installation descriptions for WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
 
 Windows Subsystem for Linux (WSL) is a feature of Windows that allows you to run a Linux environment on your Windows machine, without the need for a separate virtual machine or dual booting. WSL is designed to provide a seamless and productive experience for developers who want to use both Windows and Linux at the same time.
 You can then run a Linux terminal and follow the steps for Linux above
