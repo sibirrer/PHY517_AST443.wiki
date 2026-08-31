@@ -14,7 +14,7 @@ These are installed on data processing computers in the Astro Computing Lab.
 
 ### Examples
 
-An example LaTeX document is [example.tex](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/example.tex) in this repository, along with [references.bib](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/references.bib) as example references file.  
+An example LaTeX document is [example.tex](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/example.tex) in this repository, along with [references.bib](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/references.bib) as example references file and the reference style file [aasjournalv7.bst](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/aasjournalv7.bst).  
 You will also need [sofi_composite_2_crop.jpg](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/sofi_composite_2_crop.jpg) and the [aastex631.cls](https://github.com/sibirrer/PHY517_AST443/blob/main/documents/aastex631.cls) style file to compile without errors.  To compile this document, execute the following from the command line:
 ```
 pdflatex example.tex
